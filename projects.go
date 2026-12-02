@@ -46,7 +46,7 @@ var projects = []Project{
 		C:           5,
 		Phase:       1.05,
 	},
-	{
+/*	{
 		Title:       "jtp",
 		Description: "a binary protocol for images",
 		Year:        2026,
@@ -56,7 +56,7 @@ var projects = []Project{
 		B:           1,
 		C:           2,
 		Phase:       0,
-	},
+	}, */
 	{
 		Title:       "oscilloscope",
 		Description: "images converted to audio waveforms",
